@@ -42,6 +42,9 @@ window.PORTFOLIO = {
     { id: 'partnerships', nav: 'Partnerships', title: 'Strategic Partnerships & Provider Growth', resume: 'partnerships', lead: 'reference-lab',
       intro: 'Relationships that open new referral channels, from a reference laboratory partnership with a large provider network to provider implementation, adoption and education.',
       competencies: ['Strategic Partnership Development', 'Business Development', 'Provider Implementation', 'Stakeholder Management', 'Vendor Evaluation', 'Healthcare Marketing'],
+      /* Confirmed by Jessica: her role and the rollout. No results figures. */
+      example: { id: 'nobilis-preferred-vendor', eyebrow: 'Example · ClickMD Patients, 2016–2017', title: 'Preferred vendor designation with Nobilis Health',
+        body: 'I won ClickMD Patients a preferred vendor designation with Nobilis Health. I pitched ClickMD to Nobilis, built the relationship over time, showed results from campaigns we ran for Nobilis-affiliated practices, and took us through their vendor approval. After the designation, ClickMD ran marketing for Nobilis facilities, with campaign budgets shared between the practices and Nobilis Health.' },
       cases: ['due-diligence', 'marketing-demand'] },
     { id: 'sales', nav: 'Sales Leadership', title: 'Sales Leadership', resume: 'sales', lead: 'operations-scale',
       intro: 'Building and leading multi-state diagnostics teams: hiring at pace, coaching, promotions and performance management, reporting to the CEO and COO.',
@@ -217,7 +220,7 @@ window.PORTFOLIO = {
     { title: 'Account Manager', org: 'GeneID', dates: 'Jan 2019 – Oct 2022', where: 'Houston, TX',
       points: ['Top Performing Account Manager company-wide in 2020, 2021 and 2022.', 'Built a new territory from the ground up.'] },
     { title: 'Founder and Healthcare Consultant', org: 'ClickMD Patients', dates: 'Apr 2015 – Jan 2019', where: 'Houston, TX',
-      points: ['Advised physician practices, imaging centers, surgical facilities and hospitals on referral growth, patient acquisition and marketing.', 'Managed healthcare marketing programs above $500,000 a year, tracked on ROI and cost per acquired patient.', 'Organized and emceed a NASS 2016 seminar where spine startups presented to surgeons as prospective investors.'] },
+      points: ['Advised physician practices, imaging centers, surgical facilities and hospitals on referral growth, patient acquisition and marketing.', 'Managed healthcare marketing programs above $500,000 a year, tracked on ROI and cost per acquired patient.', 'Won preferred vendor designation with Nobilis Health (2016–2017).', 'Organized and emceed a NASS 2016 seminar where spine startups presented to surgeons as prospective investors.'] },
     { title: 'Marketing Specialist', org: 'Houston Orthopedic & Spine Hospital', dates: 'Jul 2013 – Apr 2015', where: 'Houston, TX',
       points: ['Coordinated referral development for 26 orthopedic and spine surgeons.'] }
   ],

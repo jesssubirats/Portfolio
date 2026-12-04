@@ -25,7 +25,7 @@
   function deepLink(c) { return c.deepDive ? '<a class="deep-link" href="#case-' + esc(c.id) + '/' + esc(c.deepDive.id) + '">' + esc(c.deepDive.title) + '</a>' : ''; }
   function exampleHtml(x) {
     return '<article class="card example" id="' + esc(x.id) + '"><span class="eyebrow">' + esc(x.eyebrow) + '</span><h3>' + esc(x.title) + '</h3><p>' + esc(x.body) + '</p>' +
-      '<div class="standard"><span class="eyebrow">45-day expectations per rep</span><ul>' + x.standard.map(function (s) { return '<li><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + '</span></li>'; }).join('') + '</ul></div></article>';
+      (x.standard ? '<div class="standard"><span class="eyebrow">45-day expectations per rep</span><ul>' + x.standard.map(function (s) { return '<li><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + '</span></li>'; }).join('') + '</ul></div>' : '') + '</article>';
   }
   function deepDiveHtml(c) {
     var d = c.deepDive, f = d.funnel, k = d.compare;

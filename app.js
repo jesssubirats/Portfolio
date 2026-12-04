@@ -178,7 +178,7 @@
     var t = e.target.closest('button, a'); if (!t) return;
     if (t.dataset.filter) { state.filter = t.dataset.filter; $$('[data-filter]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.filter === state.filter)); }); $('#asset-grid').innerHTML = assetsHtml(); return; }
     if (t.dataset.asset) { var x = assetOf(t.dataset.asset); openLightbox(x.img, x.title, x.shows + (x.note ? ' ' + x.note : '')); return; }
-    if (t.dataset.preview) { var r = resumeOf(t.dataset.preview); openLightbox('resumes/preview-' + r.id + '.png', r.title + ' résumé, page 1', 'Open the PDF for both pages.'); return; }
+    if (t.dataset.preview) { var r = resumeOf(t.dataset.preview); openLightbox('preview-' + r.id + '.png', r.title + ' résumé, page 1', 'Open the PDF for both pages.'); return; }
     if (t.dataset.copy) { copyText(t.dataset.copy, t); return; }
     if (t.dataset.share) { e.preventDefault(); var url = location.href.split('#')[0] + '#' + t.dataset.share; copyText(url, t); return; }
     if (t.id === 'menu-btn') { var open = !document.body.classList.contains('menu-open'); document.body.classList.toggle('menu-open', open); t.setAttribute('aria-expanded', String(open)); return; }
